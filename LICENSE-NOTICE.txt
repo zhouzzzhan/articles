@@ -189,6 +189,7 @@ N0231	Training of photonic neural networks through in situ backpropagation and g
 N0232	Linear programmable nanophotonic processors	Optica 2018	DOI 10.1364/optica.5.001623	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
 N0233	Demonstration of a 4 × 4-port universal linear circuit	Optica 2016	DOI 10.1364/optica.3.001348	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
 N0234	Perfect optics with imperfect components	Optica 2015	DOI 10.1364/optica.2.000747	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0235	Fully forward mode training for optical neural networks	Nature 2024	DOI 10.1038/s41586-024-07687-4	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	PDF: 无
 N0178	Non-volatile, compact, and broadband multimode matrix vector multiplication for photonic neuromorphic computing	Sci. Rep. 2026	DOI 10.1038/s41598-026-77326-7	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
 N0200	Noise in the analog programmable-photonic computation model	Nat. Commun. 2026	DOI 10.1038/s41467-026-80548-y	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
 N0209	Scalable high-order integrated photonic tensor processor via frequency-domain modulation	Optica 2026	DOI 10.1364/optica.579208	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
@@ -198,3 +199,4 @@ N0217	Integrated optical-to-optical gain in a silicon photonic modulator neuron	
 N0218	Compact, efficient, and scalable nanobeam core for photonic matrix-vector multiplication	Optica 2024	DOI 10.1364/optica.506603	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0219	Realization of an integrated coherent photonic platform for scalable matrix operations	Optica 2024	DOI 10.1364/optica.507525	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0220	Silicon photonic neuromorphic accelerator using integrated coherent transmit-receive optical sub-assemblies	Optica 2024	DOI 10.1364/optica.514341	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0239	Parallel photonic chip for nanosecond end-to-end image processing, transmission, and reconstruction	Optica 2024	DOI 10.1364/optica.516241	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
