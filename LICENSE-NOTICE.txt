@@ -1,0 +1,169 @@
+本目录为公开网站的内容。各篇论文的正文图版权归作者所有, 许可以下表为准; 全文 PDF 的版权归作者与出版社所有。
+
+N0003	An integrated large-scale photonic accelerator with ultralow latency	Nature 2025	DOI 10.1038/s41586-025-08786-6	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0005	Partial coherence enhances parallelized photonic computing	Nature 2024	DOI 10.1038/s41586-024-07590-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 出版社正式版
+N0006	All-analog photoelectronic chip for high-speed vision tasks	Nature 2023	DOI 10.1038/s41586-023-06558-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0014	High-speed non-volatile barium titanate field-programmable photonic gate array	Nat. Photon. 2026	DOI 10.1038/s41566-026-01934-y	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0015	Efficient multi-body shape optimization of on-chip nanophotonic neural network	npj Nanophoton. 2026	DOI 10.1038/s44310-026-00144-2	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0016	Real-time optical signal equalization with a silicon photonic spatially distributed reservoir computer	Nat. Photon. 2026	DOI 10.1038/s41566-026-01968-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0017	Free-space and on-chip diffractive deep neural network for next-generation optical computing	npj Nanophoton. 2026	DOI 10.1038/s44310-026-00146-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0022	SEPhIA: spiking electro-photonic integrated tiled architecture leveraging multi-wavelength lasers for scalable optical neuromorphic computing	npj Unconv. Comput. 2026	DOI 10.1038/s44335-026-00102-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0025	Integrated photonic programmable random matrix generator with minimal active components	npj Nanophoton. 2025	DOI 10.1038/s44310-025-00054-9	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0030	Large-scale photonic processors and their applications	npj Nanophoton. 2025	DOI 10.1038/s44310-025-00075-4	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0032	Integrated platforms and techniques for photonic neural networks	npj Nanophoton. 2025	DOI 10.1038/s44310-025-00088-z	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0033	Arbitrary control over multimode wave propagation for machine learning	Nat. Phys. 2025	DOI 10.1038/s41567-025-03094-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0036	Fully nonlinear neuromorphic computing with linear wave scattering	Nat. Phys. 2024	DOI 10.1038/s41567-024-02534-9	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0037	Silicon photonics for high-speed communications and photonic signal processing	npj Nanophoton. 2024	DOI 10.1038/s44310-024-00024-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0038	Ultra-high endurance silicon photonic memory using vanadium dioxide	npj Nanophoton. 2024	DOI 10.1038/s44310-024-00038-1	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0039	Integrated non-reciprocal magneto-optics with ultra-high endurance for photonic in-memory computing	Nat. Photon. 2024	DOI 10.1038/s41566-024-01549-1	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0049	High-speed programmable photonic circuits in a cryogenically compatible, visible–near-infrared 200 mm CMOS architecture	Nat. Photon. 2021	DOI 10.1038/s41566-021-00903-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0051	Neuromorphic photonic computing with an electro-optic analog memory	Nat. Commun. 2026	DOI 10.1038/s41467-026-69084-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0052	Inverse-designed nanophotonic neural network accelerators for ultra-compact optical computing	Nat. Commun. 2026	DOI 10.1038/s41467-026-68648-1	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0053	Deep neural network inference on an integrated, reconfigurable photonic tensor processor	Nat. Commun. 2026	DOI 10.1038/s41467-026-71599-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0054	Programmable Three-dimensional Photonic Neural Network Chip	Nat. Commun. 2026	DOI 10.1038/s41467-026-72316-9	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0055	Photonic computing enabled end-to-end image compression and reconstruction with adjustable ratio and high-fidelity	Nat. Commun. 2026	DOI 10.1038/s41467-026-71296-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0056	Integrated van der Waals waveguides for all-optical nonlinear photonic circuits	Nat. Commun. 2026	DOI 10.1038/s41467-026-73107-y	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0057	Compact photonic spiking neuron with inherent stochasticity based on phase-change material for probabilistic computing	Nat. Commun. 2026	DOI 10.1038/s41467-026-73070-8	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0058	Photonic Mixture-of-Experts for scalable multi-task on-chip optical neural networks	Nat. Commun. 2026	DOI 10.1038/s41467-026-73983-4	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
+N0059	Light polarization-based electro-optic memory	Nat. Commun. 2026	DOI 10.1038/s41467-026-75086-6	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0060	WDM-enabled multi-core parallel programmable photonic signal processor	Nat. Commun. 2026	DOI 10.1038/s41467-026-75557-w	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0061	Reconfigurable optical arithmetic logic unit and its applications	Nat. Commun. 2026	DOI 10.1038/s41467-026-75750-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0062	Ultrafast reconfigurable topological-modulators-based photonic processing accelerator	Nat. Commun. 2026	DOI 10.1038/s41467-026-75993-8	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0063	65 TOPS optoelectronic multi-core computing unlocking multi-feature fusion enhancement	Nat. Commun. 2026	DOI 10.1038/s41467-026-76128-9	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0064	High-precision integrated diffractive optical networks enabling regression analysis	Nat. Commun. 2026	DOI 10.1038/s41467-026-76933-2	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0065	Photonic integrated computing engine for concurrent optical computing	Nat. Commun. 2026	DOI 10.1038/s41467-026-76872-y	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0066	Quantum nonlinearity for optical neural computing	Nat. Commun. 2026	DOI 10.1038/s41467-026-77202-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0067	Microrings as programmable temporal kernels enabling photonic AI beyond 100 Gbaud	Nat. Commun. 2026	DOI 10.1038/s41467-026-77446-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0068	A spectral-spatial interweaver for hyperdimensional photonic computing	Nat. Commun. 2026	DOI 10.1038/s41467-026-78734-z	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
+N0069	Scalable 3D hybrid integrated photonic computing chiplets	Nat. Commun. 2026	DOI 10.1038/s41467-026-79044-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
+N0070	Spectral convolutional neural network chip for in-sensor edge computing of incoherent natural light	Nat. Commun. 2025	DOI 10.1038/s41467-024-55558-3	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0071	TOPS-speed complex-valued convolutional accelerator for feature extraction and inference	Nat. Commun. 2025	DOI 10.1038/s41467-024-55321-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0072	Versatile parallel signal processing with a scalable silicon photonic chip	Nat. Commun. 2025	DOI 10.1038/s41467-024-55162-5	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0073	Asymmetrical estimator for training encapsulated deep photonic neural networks	Nat. Commun. 2025	DOI 10.1038/s41467-025-57459-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0074	Microheater hotspot engineering for spatially resolved and repeatable multi-level switching in foundry-processed phase change silicon photonics	Nat. Commun. 2025	DOI 10.1038/s41467-025-59399-6	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0075	Thin-film lithium niobate photonic circuit for ray tracing acceleration	Nat. Commun. 2025	DOI 10.1038/s41467-025-61234-x	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0076	Digital-analog hybrid matrix multiplication processor for optical neural networks	Nat. Commun. 2025	DOI 10.1038/s41467-025-62586-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0077	Highly efficient photonic convolver via lossless mode-division fan-in	Nat. Commun. 2025	DOI 10.1038/s41467-025-62954-w	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0078	Nonreciprocal surface plasmonic neural network for decoupled bidirectional analogue computing	Nat. Commun. 2025	DOI 10.1038/s41467-025-63103-z	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0079	Universal photonic processor for spatial mode decomposition	Nat. Commun. 2025	DOI 10.1038/s41467-025-63359-5	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0080	Integrated lithium niobate photonic computing circuit based on efficient and high-speed electro-optic conversion	Nat. Commun. 2025	DOI 10.1038/s41467-025-62635-8	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0081	The spatial complexity of optical computing: toward space-efficient design	Nat. Commun. 2025	DOI 10.1038/s41467-025-63453-8	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0082	Photonic edge intelligence chip for multi-modal sensing, inference and learning	Nat. Commun. 2025	DOI 10.1038/s41467-025-65151-x	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0083	High computational density nanophotonic media for machine learning inference	Nat. Commun. 2025	DOI 10.1038/s41467-025-65213-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0084	Gradient descent in materia through homodyne gradient extraction	Nat. Commun. 2025	DOI 10.1038/s41467-025-65155-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0085	Hundred-layer photonic deep learning	Nat. Commun. 2025	DOI 10.1038/s41467-025-65356-0	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0086	Nonlinear optical vector processing using linear silicon photonic circuits for 50 Gb/s memory and string similarity functions	Nat. Commun. 2025	DOI 10.1038/s41467-025-66286-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0087	All-optical temporal integration mediated by subwavelength heat antennas	Nat. Commun. 2025	DOI 10.1038/s41467-025-67726-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0088	High-speed and energy-efficient non-volatile silicon photonic memory based on heterogeneously integrated memresonator	Nat. Commun. 2024	DOI 10.1038/s41467-024-44773-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0089	Roadmapping the next generation of silicon photonics	Nat. Commun. 2024	DOI 10.1038/s41467-024-44750-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 出版社正式版
+N0090	High-efficiency reinforcement learning with hybrid architecture photonic integrated circuit	Nat. Commun. 2024	DOI 10.1038/s41467-024-45305-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0091	General-purpose programmable photonic processor for advanced radiofrequency applications	Nat. Commun. 2024	DOI 10.1038/s41467-024-45888-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0092	All-in-one, all-optical logic gates using liquid metal plasmon nonlinearity	Nat. Commun. 2024	DOI 10.1038/s41467-024-46014-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0093	Monolithic back-end-of-line integration of phase change materials into foundry-manufactured silicon photonics	Nat. Commun. 2024	DOI 10.1038/s41467-024-47206-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0094	Integrated photonic encoder for low power and high-speed image processing	Nat. Commun. 2024	DOI 10.1038/s41467-024-48099-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0095	Perfect linear optics using silicon photonics	Nat. Commun. 2024	DOI 10.1038/s41467-024-49768-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0096	I/O-efficient iterative matrix inversion with photonic integrated circuits	Nat. Commun. 2024	DOI 10.1038/s41467-024-50302-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0097	Multimodal deep learning using on-chip diffractive optics with in situ training capability	Nat. Commun. 2024	DOI 10.1038/s41467-024-50677-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0098	Terahertz spoof plasmonic neural network for diffractive information recognition and processing	Nat. Commun. 2024	DOI 10.1038/s41467-024-51210-2	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0099	Ultra-broadband all-optical nonlinear activation function enabled by MoTe2/optical waveguide integrated devices	Nat. Commun. 2024	DOI 10.1038/s41467-024-53371-6	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0100	120 GOPS Photonic tensor core in thin-film lithium niobate for inference and in situ training	Nat. Commun. 2024	DOI 10.1038/s41467-024-53261-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0101	Ultrafast silicon photonic reservoir computing engine delivering over 200 TOPS	Nat. Commun. 2024	DOI 10.1038/s41467-024-55172-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0102	Photonic machine learning with on-chip diffractive optics	Nat. Commun. 2023	DOI 10.1038/s41467-022-35772-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0103	Microcomb-based integrated photonic processing unit	Nat. Commun. 2023	DOI 10.1038/s41467-022-35506-9	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0104	In-memory photonic dot-product engine with electrically programmable weight banks	Nat. Commun. 2023	DOI 10.1038/s41467-023-38473-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0105	Compact optical convolution processing unit based on multimode interference	Nat. Commun. 2023	DOI 10.1038/s41467-023-38786-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0106	Optofluidic memory and self-induced nonlinear optical phase change for reservoir computing in silicon photonics	Nat. Commun. 2023	DOI 10.1038/s41467-023-40127-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0107	Graphene/silicon heterojunction for reconfigurable phase-relevant activation function in coherent optical neural networks	Nat. Commun. 2023	DOI 10.1038/s41467-023-42116-6	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0108	Space-efficient optical computing with an integrated chip diffractive neural network	Nat. Commun. 2022	DOI 10.1038/s41467-022-28702-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0109	Integrated photonic metasystem for image classifications at telecommunication wavelength	Nat. Commun. 2022	DOI 10.1038/s41467-022-29856-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0110	On-chip bacterial foraging training in silicon photonic circuits for projection-enabled nonlinear classification	Nat. Commun. 2022	DOI 10.1038/s41467-022-30906-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0111	Enabling scalable optical computing in synthetic frequency dimension using integrated cavity acousto-optics	Nat. Commun. 2022	DOI 10.1038/s41467-022-33132-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0112	Noise-resilient and high-speed deep learning with coherent silicon photonics	Nat. Commun. 2022	DOI 10.1038/s41467-022-33259-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0113	Nonlinear germanium-silicon photodiode for activation and monitoring in photonic neuromorphic networks	Nat. Commun. 2022	DOI 10.1038/s41467-022-33877-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0114	Direct retrieval of Zernike-based pupil functions using integrated diffractive deep neural networks	Nat. Commun. 2022	DOI 10.1038/s41467-022-35349-4	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0115	High-order tensor flow processing using integrated photonic circuits	Nat. Commun. 2022	DOI 10.1038/s41467-022-35723-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0116	Programmable phase-change metasurfaces on waveguides for multimode photonic convolutional neural network	Nat. Commun. 2021	DOI 10.1038/s41467-020-20365-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0117	An optical neural chip for implementing complex-valued neural network	Nat. Commun. 2021	DOI 10.1038/s41467-020-20719-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0118	Topological optical differentiator	Nat. Commun. 2021	DOI 10.1038/s41467-021-20972-4	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0119	Arbitrary linear transformations for photons in the frequency synthetic dimension	Nat. Commun. 2021	DOI 10.1038/s41467-021-22670-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0120	Electronic-photonic arithmetic logic unit for high-speed computing	Nat. Commun. 2020	DOI 10.1038/s41467-020-16057-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0121	Multipurpose silicon photonics signal processor core	Nat. Commun. 2017	DOI 10.1038/s41467-017-00714-1	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0122	Experimental demonstration of reservoir computing on a silicon photonics chip	Nat. Commun. 2014	DOI 10.1038/ncomms4541	CC BY-NC-ND 3.0	creativecommons.org/licenses/by-nc-nd/3.0	PDF: 无
+N0123	Cascaded logic gates in nanophotonic plasmon networks	Nat. Commun. 2011	DOI 10.1038/ncomms1388	CC BY-NC-SA 3.0	creativecommons.org/licenses/by-nc-sa/3.0	PDF: 无
+N0124	Metaoptics merging computational optics and optical computing toward intelligent visual perception	Sci. Adv. 2026	DOI 10.1126/sciadv.aea8941	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0125	Optical logic convolutional neural network	Sci. Adv. 2026	DOI 10.1126/sciadv.aea9278	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0126	Nonvolatile photonic field-programmable coupler array	Sci. Adv. 2026	DOI 10.1126/sciadv.aec7329	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 无
+N0127	High-precision time-domain parallelism photonic computing	Sci. Adv. 2026	DOI 10.1126/sciadv.aef7533	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0128	Programmable photonic neural engine with all-optical nonlinear activation and 40,000 connections	Sci. Adv. 2026	DOI 10.1126/sciadv.aee9649	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 无
+N0129	High-speed reservoir computing using photonic integrated circuit optical parametric oscillators	Sci. Adv. 2026	DOI 10.1126/sciadv.aeb3077	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 预印本
+N0130	Complex-valued matrix-vector multiplication using a scalable coherent photonic processor	Sci. Adv. 2025	DOI 10.1126/sciadv.ads7475	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0131	Hypermultiplexed integrated photonics–based optical tensor processor	Sci. Adv. 2025	DOI 10.1126/sciadv.adu0228	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0132	Freeform direct-write and rewritable photonic integrated circuits in phase-change thin films	Sci. Adv. 2024	DOI 10.1126/sciadv.adk1361	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0133	Spatially varying nanophotonic neural networks	Sci. Adv. 2024	DOI 10.1126/sciadv.adp0391	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0134	Photonic unsupervised learning variational autoencoder for high-throughput and low-latency image transmission	Sci. Adv. 2023	DOI 10.1126/sciadv.adf8437	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0135	CMOS-compatible electro-optical SRAM cavity device based on negative differential resistance	Sci. Adv. 2023	DOI 10.1126/sciadv.adf5589	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 无
+N0136	Experimental realization of convolution processing in photonic synthetic frequency dimensions	Sci. Adv. 2023	DOI 10.1126/sciadv.adi4956	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0137	Event-driven adaptive optical neural network	Sci. Adv. 2023	DOI 10.1126/sciadv.adi9127	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 出版社正式版
+N0138	Harnessing optoelectronic noises in a photonic generative network	Sci. Adv. 2022	DOI 10.1126/sciadv.abm2956	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0139	All-optical graph representation learning using integrated diffractive photonic computing units	Sci. Adv. 2022	DOI 10.1126/sciadv.abn7630	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/	PDF: 预印本
+N0140	Nonvolatile programmable silicon photonics using an ultralow-loss Sb 2 Se 3 phase change material	Sci. Adv. 2021	DOI 10.1126/sciadv.abg3500	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 预印本
+N0141	In-memory computing on a photonic platform	Sci. Adv. 2019	DOI 10.1126/sciadv.aau5759	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 出版社正式版
+N0142	On-chip photonic synapse	Sci. Adv. 2017	DOI 10.1126/sciadv.1700160	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 出版社正式版
+N0143	SUANPAN: scalable photonic linear vector machine	Light: Science & Applications 2026	DOI 10.1038/s41377-025-02059-7	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0144	Femto-joule threshold reconfigurable all-optical nonlinear activators for picosecond pulsed optical neural networks	Light: Science & Applications 2026	DOI 10.1038/s41377-025-02175-4	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0145	Microcomb-enabled parallel self- calibration optical convolution streaming processor	Light: Science & Applications 2026	DOI 10.1038/s41377-025-02093-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0146	Integrated photonic 3D tensor processing engine	Light: Science & Applications 2026	DOI 10.1038/s41377-026-02183-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0147	LightIN: a versatile silicon-integrated photonic field programmable gate array with an intelligent configuration framework for next-generation AI clusters	Light: Science & Applications 2026	DOI 10.1038/s41377-026-02209-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0148	Bio-inspired backpropagation-free training for optical neural networks	Light: Science & Applications 2026	DOI 10.1038/s41377-026-02394-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0149	On-chip non-volatile all-optical residual neural network accelerator	Light: Science & Applications 2026	DOI 10.1038/s41377-026-02325-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0150	High-integrated photonic tensor core utilizing high-dimensional lightwave and microwave multidomain multiplexing	Light: Science & Applications 2025	DOI 10.1038/s41377-024-01706-9	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0151	Ultra-compact multi-task processor based on in-memory optical computing	Light: Science & Applications 2025	DOI 10.1038/s41377-025-01814-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0152	Multi-wavelength optical information processing with deep reinforcement learning	Light: Science & Applications 2025	DOI 10.1038/s41377-025-01846-6	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0153	Scaling up for end-to-end on-chip photonic neural network inference	Light: Science & Applications 2025	DOI 10.1038/s41377-025-02029-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0154	Photonic neuromorphic architecture for tens-of-task lifelong learning	Light: Science & Applications 2024	DOI 10.1038/s41377-024-01395-4	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0155	Optical neural networks: progress and challenges	Light: Science & Applications 2024	DOI 10.1038/s41377-024-01590-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0156	Electrical programmable multilevel nonvolatile photonic random-access memory	Light: Science & Applications 2023	DOI 10.1038/s41377-023-01213-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0157	Photonic matrix multiplication lights up photonic accelerator and beyond	Light: Science & Applications 2022	DOI 10.1038/s41377-022-00717-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0158	Ultracompact meta-imagers for arbitrary all-optical convolution	Light: Science & Applications 2022	DOI 10.1038/s41377-022-00752-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0159	LOEN: Lensless opto-electronic neural network empowered machine vision	Light: Science & Applications 2022	DOI 10.1038/s41377-022-00809-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0160	Reconfigurable nonlinear photonic activation function for photonic neural network based on non-volatile opto-resistive RAM switch	Light: Science & Applications 2022	DOI 10.1038/s41377-022-00976-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0161	Nanoprinted high-neuron-density optical linear perceptrons performing near-infrared inference on a CMOS chip	Light: Science & Applications 2021	DOI 10.1038/s41377-021-00483-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0162	Optical coherent dot-product chip for sophisticated deep learning regression	Light: Science & Applications 2021	DOI 10.1038/s41377-021-00666-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0163	On-chip photonic Fourier transform with surface plasmon polaritons	Light: Science & Applications 2016	DOI 10.1038/lsa.2016.34	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0164	Resonate-and-fire photonic-electronic spiking neurons for fast and efficient light-enabled neuromorphic processing systems	Commun. Phys. 2026	DOI 10.1038/s42005-026-02694-5	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 作者稿
+N0165	LightPro: a linear photonic processor with full programmability	Commun. Eng. 2026	DOI 10.1038/s44172-026-00707-3	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0166	All-silicon non-volatile optical memory based on photon avalanche-induced trapping	Commun. Phys. 2025	DOI 10.1038/s42005-025-01934-4	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0167	Annealing-inspired training of an optical neural network with ternary weights	Commun. Phys. 2025	DOI 10.1038/s42005-025-01972-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0168	Addressing optical modulator non-linearities for photonic neural networks	Commun. Eng. 2025	DOI 10.1038/s44172-025-00395-5	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0169	Photonic neuromorphic accelerator for convolutional neural networks based on an integrated reconfigurable mesh	Commun. Eng. 2025	DOI 10.1038/s44172-025-00416-3	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0170	Efficient off-chip configuration method for scalable programmable photonic integrated circuits	Commun. Phys. 2025	DOI 10.1038/s42005-025-02135-9	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0171	Comprehensive model of MZI-based circuits for photonic computing applications	Commun. Phys. 2025	DOI 10.1038/s42005-025-02176-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0172	Efficient hardware error correction with hybrid on-offline configuration algorithm for optical processor	Commun. Phys. 2025	DOI 10.1038/s42005-025-02247-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0173	Energy efficient photonic memory based on electrically programmable embedded III-V/Si memristors: switches and filters	Commun. Eng. 2024	DOI 10.1038/s44172-024-00197-1	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0174	Design of a monolithic silicon-on-insulator resonator spiking neuron	Commun. Phys. 2024	DOI 10.1038/s42005-024-01769-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0175	Exploring the potential of self-pulsing optical microresonators for spiking neural networks and sensing	Commun. Phys. 2024	DOI 10.1038/s42005-024-01869-2	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0176	Time-domain photonic image processor based on speckle projection and reservoir computing	Commun. Phys. 2023	DOI 10.1038/s42005-023-01368-w	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0177	Scalable reservoir computing on coherent linear photonic processor	Commun. Phys. 2021	DOI 10.1038/s42005-021-00519-1	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0179	Sub-milliwatt threshold power and tunable-bias all-optical nonlinear activation function using vanadium dioxide for wavelength-division multiplexing photonic neural networks	Sci. Rep. 2025	DOI 10.1038/s41598-025-90350-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0180	All-optical convolutional neural network based on phase change materials in silicon photonics platform	Sci. Rep. 2025	DOI 10.1038/s41598-025-06259-4	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 无
+N0181	Transparent conductive oxides as a material platform for a realization of all-optical photonic neural networks	Sci. Rep. 2025	DOI 10.1038/s41598-025-96226-w	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0182	Optical XOR logic gate design in two dimensional photonic crystal using ANN and PSO	Sci. Rep. 2025	DOI 10.1038/s41598-025-12146-9	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0183	Programmable diffractive deep neural networks enabled by integrated rewritable metasurfaces	Sci. Rep. 2025	DOI 10.1038/s41598-025-19638-8	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0184	Optical neural networks with intensity‑based projection layers as effective nonlinear activations	Sci. Rep. 2025	DOI 10.1038/s41598-025-30632-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0185	Towards a high-density photonic tensor core enabled by intensity-modulated microrings and photonic wire bonding	Sci. Rep. 2023	DOI 10.1038/s41598-023-27724-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0186	A photonic complex perceptron for ultrafast data processing	Sci. Rep. 2022	DOI 10.1038/s41598-022-08087-2	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0187	Programmable photonic neural networks combining WDM with coherent linear optics	Sci. Rep. 2022	DOI 10.1038/s41598-022-09370-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0188	Realization of optical logic gates using on-chip diffractive optical neural networks	Sci. Rep. 2022	DOI 10.1038/s41598-022-19973-0	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0189	Reservoir computing based on a silicon microring and time multiplexing for binary and analog operations	Sci. Rep. 2021	DOI 10.1038/s41598-021-94952-5	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0190	On-chip photonic decision maker using spontaneous mode switching in a ring laser	Sci. Rep. 2019	DOI 10.1038/s41598-019-45754-3	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0191	All-optical majority gate based on an injection-locked laser	Sci. Rep. 2019	DOI 10.1038/s41598-019-51025-y	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0192	Toward Fast Neural Computing using All-Photonic Phase Change Spiking Neurons	Sci. Rep. 2018	DOI 10.1038/s41598-018-31365-x	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0193	Neuromorphic photonic networks using silicon photonic weight banks	Sci. Rep. 2017	DOI 10.1038/s41598-017-07754-z	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 预印本
+N0194	Integrated photonics with programmable non-volatile memory	Sci. Rep. 2016	DOI 10.1038/srep22616	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0195	Nanoscale on-chip all-optical logic parity checker in integrated plasmonic circuits in optical communication range	Sci. Rep. 2016	DOI 10.1038/srep24433	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0196	Graphene-assisted multiple-input high-base optical computing	Sci. Rep. 2016	DOI 10.1038/srep32911	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0197	Chip-integrated ultrawide-band all-optical logic comparator in plasmonic circuits	Sci. Rep. 2014	DOI 10.1038/srep03869	CC BY-NC-ND 3.0	creativecommons.org/licenses/by-nc-nd/3.0	PDF: 无
+N0198	All-optical differential equation solver with constant-coefficient tunable based on a single microring resonator	Sci. Rep. 2014	DOI 10.1038/srep05581	CC BY 4.0	creativecommons.org/licenses/by/4.0	PDF: 无
+N0199	Integrated all-optical logic discriminators based on plasmonic bandgap engineering	Sci. Rep. 2013	DOI 10.1038/srep02778	CC BY-NC-ND 3.0	creativecommons.org/licenses/by-nc-nd/3.0	PDF: 预印本
+N0178	Non-volatile, compact, and broadband multimode matrix vector multiplication for photonic neuromorphic computing	Sci. Rep. 2026	DOI 10.1038/s41598-026-77326-7	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
+N0200	Noise in the analog programmable-photonic computation model	Nat. Commun. 2026	DOI 10.1038/s41467-026-80548-y	CC BY-NC-ND 4.0	creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
