@@ -169,8 +169,34 @@ N0205,Calculating with light using a chip-scale all-optical abacus,J. Feldmann,7
 N0206,An integrated photonics engine for unsupervised correlation detection,Syed Ghazi Sarwat,9,Science Advances,Sci. Adv.,2022-06-03,10.1126/sciadv.abn3243,牛津大学 Harish Bhaskaran 组,CC BY 4.0,1103,abstracts/N0206.txt
 N0207,Antimony thin films demonstrate programmable optical nonlinearity,Zengguang Cheng,7,Science Advances,Sci. Adv.,2021-01-01,10.1126/sciadv.abd7097,牛津大学 Harish Bhaskaran 组,CC BY 4.0,985,abstracts/N0207.txt
 N0208,Plasmonic nanogap enhanced phase-change devices with dual electrical-optical functionality,Nikolaos Farmakidis,9,Science Advances,Sci. Adv.,2019-11-01,10.1126/sciadv.aaw2687,牛津大学 Harish Bhaskaran 组,CC BY 4.0,1089,abstracts/N0208.txt
+N0210,Self-configuring universal multichannel and multidimensional integrated photonic processing engine,Zengqi Chen,11,Optica,Optica,2026-09-03,10.1364/optica.608118,,Optica OA License v2,1220,abstracts/N0210.txt
+N0212,High-speed multifunctional photonic memory on a foundry-processed photonic platform,Sadra Rahimi Kari,12,Optica,Optica,2025-01-10,10.1364/optica.536866,,Optica OA License v2,1382,abstracts/N0212.txt
+N0214,Waveguide-multiplexed photonic matrix–vector multiplication processor using multiport photodetectors,Rui Tang,6,Optica,Optica,2025-06-04,10.1364/optica.552023,,Optica OA License v2,1687,abstracts/N0214.txt
+N0215,Hardware-efficient photonic tensor core: accelerating deep neural networks with structured compression,Shupeng Ning,6,Optica,Optica,2025-07-14,10.1364/optica.559604,,Optica OA License v2,1644,abstracts/N0215.txt
+N0216,Photonic logic tensor computing beyond Tbit/s per core,Wenkai Zhang,12,Optica,Optica,2025-08-08,10.1364/optica.557867,,Optica OA License v2,1303,abstracts/N0216.txt
+N0221,Control-free and efficient integrated photonic neural networks via hardware-aware training and pruning,Tengji Xu,11,Optica,Optica,2024-07-23,10.1364/optica.523225,,Optica OA License v2,1451,abstracts/N0221.txt
+N0222,"All-optical organic photochemical integrated nanophotonic memory: low-loss, continuously tunable, non-volatile",Simon Bilodeau,7,Optica,Optica,2024-09-03,10.1364/optica.529336,,Optica OA License v2,1487,abstracts/N0222.txt
+N0223,Experimental evaluation of digitally verifiable photonic computing for blockchain and cryptocurrency,Sunil Pai,12,Optica,Optica,2023-04-27,10.1364/optica.476173,,Optica OA License v2,823,abstracts/N0223.txt
+N0224,Integrated WDM-compatible optical mode division multiplexing neural network accelerator,Ruoyu Yin,11,Optica,Optica,2023-12-15,10.1364/optica.500523,,Optica OA License v2,1248,abstracts/N0224.txt
+N0225,Silicon microring synapses enable photonic deep learning beyond 9-bit precision,Weipeng Zhang,9,Optica,Optica,2022-05-20,10.1364/optica.446100,,Optica OA License v2,816,abstracts/N0225.txt
+N0226,Silicon photonic architecture for training deep neural networks with direct feedback alignment,Matthew J. Filipovich,9,Optica,Optica,2022-11-23,10.1364/optica.475493,,Optica OA License v2,1240,abstracts/N0226.txt
+N0227,Hardware error correction for programmable photonics,Saumil Bandyopadhyay,3,Optica,Optica,2021-09-27,10.1364/optica.424052,,Optica OA License v1,1133,abstracts/N0227.txt
+N0228,"Photonic neural field on a silicon chip: large-scale, high-speed neuro-inspired computing and sensing",Satoshi Sunada,2,Optica,Optica,2021-11-02,10.1364/optica.434918,,Optica OA License v1,1611,abstracts/N0228.txt
+N0229,Experimental investigation of silicon and silicon nitride platforms for phase-change photonic in-memory computing,Xuan Li,8,Optica,Optica,2020-03-03,10.1364/optica.379228,,CC BY 4.0,1327,abstracts/N0229.txt
+N0230,Accelerating recurrent Ising machines in photonic integrated circuits,Mihika Prabhu,12,Optica,Optica,2020-05-18,10.1364/optica.386613,,Optica OA License v1,1494,abstracts/N0230.txt
+N0231,Training of photonic neural networks through in situ backpropagation and gradient measurement,Tyler W. Hughes,4,Optica,Optica,2018-07-19,10.1364/optica.5.000864,,Optica OA License v1,1259,abstracts/N0231.txt
+N0232,Linear programmable nanophotonic processors,Nicholas C. Harris,11,Optica,Optica,2018-12-20,10.1364/optica.5.001623,,Optica OA License v1,443,abstracts/N0232.txt
+N0233,Demonstration of a 4 × 4-port universal linear circuit,Antonio Ribeiro,4,Optica,Optica,2016-11-11,10.1364/optica.3.001348,,Optica OA License v1,796,abstracts/N0233.txt
+N0234,Perfect optics with imperfect components,David A. B. Miller,1,Optica,Optica,2015-08-18,10.1364/optica.2.000747,,Optica OA License v1,984,abstracts/N0234.txt
 N0178,"Non-volatile, compact, and broadband multimode matrix vector multiplication for photonic neuromorphic computing",Ali Atri,2,Scientific Reports,Sci. Rep.,2026-10-24,10.1038/s41598-026-77326-7,,CC BY-NC-ND 4.0,1580,abstracts/N0178.txt
 N0200,Noise in the analog programmable-photonic computation model,Raúl López-March,4,Nature Communications,Nat. Commun.,2026-12-16,10.1038/s41467-026-80548-y,,CC BY-NC-ND 4.0,1417,abstracts/N0200.txt
+N0209,Scalable high-order integrated photonic tensor processor via frequency-domain modulation,Yue Wu,5,Optica,Optica,2026-05-21,10.1364/optica.579208,,Optica OA License v2,1360,abstracts/N0209.txt
+N0211,Nonvolatile photonic emulator based on phase-change coupled waveguide arrays,Liang Wang,7,Optica,Optica,2026-10-19,10.1364/optica.605248,,Optica OA License v2,2296,abstracts/N0211.txt
+N0213,On-chip optical memristors based on ferroelectric-doped graphene,Yong Zhang,11,Optica,Optica,2025-01-17,10.1364/optica.543416,,Optica OA License v2,1693,abstracts/N0213.txt
+N0217,Integrated optical-to-optical gain in a silicon photonic modulator neuron,Joshua C. Lederman,7,Optica,Optica,2025-12-04,10.1364/optica.567002,,Optica OA License v2,991,abstracts/N0217.txt
+N0218,"Compact, efficient, and scalable nanobeam core for photonic matrix-vector multiplication",Jiahui Zhang,5,Optica,Optica,2024-01-31,10.1364/optica.506603,,Optica OA License v2,1109,abstracts/N0218.txt
+N0219,Realization of an integrated coherent photonic platform for scalable matrix operations,Sadra Rahimi Kari,5,Optica,Optica,2024-04-18,10.1364/optica.507525,,Optica OA License v2,1037,abstracts/N0219.txt
+N0220,Silicon photonic neuromorphic accelerator using integrated coherent transmit-receive optical sub-assemblies,Ying Zhu,12,Optica,Optica,2024-04-19,10.1364/optica.514341,,Optica OA License v2,1270,abstracts/N0220.txt
 N0001,Integrated photonic neural network with on-chip backpropagation training,Farshid Ashtiani,3,Nature,Nature,2026-03-18,10.1038/s41586-026-10262-8,,,1479,abstracts/N0001.txt
 N0002,Optical metasurfaces for general vision processing on the edge,Jiayong Peng,10,Nature,Nature,2026-06-17,10.1038/s41586-026-10635-z,,,1589,abstracts/N0002.txt
 N0004,Universal photonic artificial intelligence acceleration,Sufi R. Ahmed,42,Nature,Nature,2025-04-09,10.1038/s41586-025-08854-x,Lightmatter,,1049,abstracts/N0004.txt

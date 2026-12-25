@@ -170,5 +170,31 @@ N0205	Calculating with light using a chip-scale all-optical abacus	Nat. Commun. 
 N0206	An integrated photonics engine for unsupervised correlation detection	Sci. Adv. 2022	DOI 10.1126/sciadv.abn3243	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 无
 N0207	Antimony thin films demonstrate programmable optical nonlinearity	Sci. Adv. 2021	DOI 10.1126/sciadv.abd7097	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 无
 N0208	Plasmonic nanogap enhanced phase-change devices with dual electrical-optical functionality	Sci. Adv. 2019	DOI 10.1126/sciadv.aaw2687	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/	PDF: 无
+N0210	Self-configuring universal multichannel and multidimensional integrated photonic processing engine	Optica 2026	DOI 10.1364/optica.608118	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0212	High-speed multifunctional photonic memory on a foundry-processed photonic platform	Optica 2025	DOI 10.1364/optica.536866	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0214	Waveguide-multiplexed photonic matrix–vector multiplication processor using multiport photodetectors	Optica 2025	DOI 10.1364/optica.552023	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0215	Hardware-efficient photonic tensor core: accelerating deep neural networks with structured compression	Optica 2025	DOI 10.1364/optica.559604	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0216	Photonic logic tensor computing beyond Tbit/s per core	Optica 2025	DOI 10.1364/optica.557867	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0221	Control-free and efficient integrated photonic neural networks via hardware-aware training and pruning	Optica 2024	DOI 10.1364/optica.523225	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0222	All-optical organic photochemical integrated nanophotonic memory: low-loss, continuously tunable, non-volatile	Optica 2024	DOI 10.1364/optica.529336	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0223	Experimental evaluation of digitally verifiable photonic computing for blockchain and cryptocurrency	Optica 2023	DOI 10.1364/optica.476173	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0224	Integrated WDM-compatible optical mode division multiplexing neural network accelerator	Optica 2023	DOI 10.1364/optica.500523	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0225	Silicon microring synapses enable photonic deep learning beyond 9-bit precision	Optica 2022	DOI 10.1364/optica.446100	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0226	Silicon photonic architecture for training deep neural networks with direct feedback alignment	Optica 2022	DOI 10.1364/optica.475493	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0227	Hardware error correction for programmable photonics	Optica 2021	DOI 10.1364/optica.424052	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0228	Photonic neural field on a silicon chip: large-scale, high-speed neuro-inspired computing and sensing	Optica 2021	DOI 10.1364/optica.434918	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0229	Experimental investigation of silicon and silicon nitride platforms for phase-change photonic in-memory computing	Optica 2020	DOI 10.1364/optica.379228	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	PDF: 无
+N0230	Accelerating recurrent Ising machines in photonic integrated circuits	Optica 2020	DOI 10.1364/optica.386613	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0231	Training of photonic neural networks through in situ backpropagation and gradient measurement	Optica 2018	DOI 10.1364/optica.5.000864	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0232	Linear programmable nanophotonic processors	Optica 2018	DOI 10.1364/optica.5.001623	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0233	Demonstration of a 4 × 4-port universal linear circuit	Optica 2016	DOI 10.1364/optica.3.001348	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
+N0234	Perfect optics with imperfect components	Optica 2015	DOI 10.1364/optica.2.000747	Optica OA License v1	https://doi.org/10.1364/OA_License_v1	PDF: 无
 N0178	Non-volatile, compact, and broadband multimode matrix vector multiplication for photonic neuromorphic computing	Sci. Rep. 2026	DOI 10.1038/s41598-026-77326-7	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0	PDF: 出版社正式版
 N0200	Noise in the analog programmable-photonic computation model	Nat. Commun. 2026	DOI 10.1038/s41467-026-80548-y	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0	PDF: 预印本
+N0209	Scalable high-order integrated photonic tensor processor via frequency-domain modulation	Optica 2026	DOI 10.1364/optica.579208	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0211	Nonvolatile photonic emulator based on phase-change coupled waveguide arrays	Optica 2026	DOI 10.1364/optica.605248	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0213	On-chip optical memristors based on ferroelectric-doped graphene	Optica 2025	DOI 10.1364/optica.543416	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0217	Integrated optical-to-optical gain in a silicon photonic modulator neuron	Optica 2025	DOI 10.1364/optica.567002	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0218	Compact, efficient, and scalable nanobeam core for photonic matrix-vector multiplication	Optica 2024	DOI 10.1364/optica.506603	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0219	Realization of an integrated coherent photonic platform for scalable matrix operations	Optica 2024	DOI 10.1364/optica.507525	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0220	Silicon photonic neuromorphic accelerator using integrated coherent transmit-receive optical sub-assemblies	Optica 2024	DOI 10.1364/optica.514341	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
