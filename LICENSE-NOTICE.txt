@@ -175,6 +175,7 @@ N0212	High-speed multifunctional photonic memory on a foundry-processed photonic
 N0214	Waveguide-multiplexed photonic matrix–vector multiplication processor using multiport photodetectors	Optica 2025	DOI 10.1364/optica.552023	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0215	Hardware-efficient photonic tensor core: accelerating deep neural networks with structured compression	Optica 2025	DOI 10.1364/optica.559604	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0216	Photonic logic tensor computing beyond Tbit/s per core	Optica 2025	DOI 10.1364/optica.557867	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
+N0219	Realization of an integrated coherent photonic platform for scalable matrix operations	Optica 2024	DOI 10.1364/optica.507525	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0221	Control-free and efficient integrated photonic neural networks via hardware-aware training and pruning	Optica 2024	DOI 10.1364/optica.523225	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0222	All-optical organic photochemical integrated nanophotonic memory: low-loss, continuously tunable, non-volatile	Optica 2024	DOI 10.1364/optica.529336	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0223	Experimental evaluation of digitally verifiable photonic computing for blockchain and cryptocurrency	Optica 2023	DOI 10.1364/optica.476173	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
@@ -197,6 +198,5 @@ N0211	Nonvolatile photonic emulator based on phase-change coupled waveguide arra
 N0213	On-chip optical memristors based on ferroelectric-doped graphene	Optica 2025	DOI 10.1364/optica.543416	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0217	Integrated optical-to-optical gain in a silicon photonic modulator neuron	Optica 2025	DOI 10.1364/optica.567002	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0218	Compact, efficient, and scalable nanobeam core for photonic matrix-vector multiplication	Optica 2024	DOI 10.1364/optica.506603	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
-N0219	Realization of an integrated coherent photonic platform for scalable matrix operations	Optica 2024	DOI 10.1364/optica.507525	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0220	Silicon photonic neuromorphic accelerator using integrated coherent transmit-receive optical sub-assemblies	Optica 2024	DOI 10.1364/optica.514341	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
 N0239	Parallel photonic chip for nanosecond end-to-end image processing, transmission, and reconstruction	Optica 2024	DOI 10.1364/optica.516241	Optica OA License v2	https://doi.org/10.1364/OA_License_v2	PDF: 无
